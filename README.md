@@ -39,7 +39,7 @@ In my spare time, I dive headfirst into the exciting worlds of 🎨 UI/UX design
 
 - 💬 Feel free to ask me anything and I'd love to help! 
 
-- 👯 ***```Keen```*** to collaborate and contribute to **Software and AI projects**. 
+- 👯 ***Keen*** to collaborate on **Full-Stack, Electronics/Hardware Simulation, and future Intelligent Systems & AI projects**.
 
 - 📫 How you can reach me: [![Gmail](https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:cheezumcali23@gmail.com)   
 
